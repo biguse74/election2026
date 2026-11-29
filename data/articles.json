@@ -1,9 +1,28 @@
 {
-  "updated_at": "2026-11-29T15:09:35+09:00",
+  "updated_at": "2026-11-30T05:03:26+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 601,
+  "count": 602,
   "articles": [
+    {
+      "date": "2026-11-29",
+      "title": "무안 군공항 주민투표 부결 우려…김산·서삼석은 침묵",
+      "url": "https://newtamsa.org/news/b1ON38",
+      "category": "심층분석",
+      "tags": [
+        "반도체",
+        "메가프로젝트",
+        "광주",
+        "군공항",
+        "무안",
+        "무안국제공항",
+        "김산",
+        "서삼석",
+        "민형배",
+        "주민투표"
+      ],
+      "author": "강진구, 박대용"
+    },
     {
       "date": "2026-11-27",
       "title": "김병주 불기소 놓고 갈린 검찰총장 후보들…첫 추가 천거",
