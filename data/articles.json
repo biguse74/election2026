@@ -1,9 +1,28 @@
 {
-  "updated_at": "2026-12-02T10:31:28+09:00",
+  "updated_at": "2026-12-03T15:30:48+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 605,
+  "count": 606,
   "articles": [
+    {
+      "date": "2026-12-03",
+      "title": "자유총연맹 남산 부지, 최저가 통일교 연관 컨소시엄에 1순위",
+      "url": "https://newtamsa.org/news/Ci8d9T",
+      "category": "단독보도",
+      "tags": [
+        "통일교",
+        "자유총연맹",
+        "자유센터",
+        "남산",
+        "파크원",
+        "강석호",
+        "행정안전부",
+        "김상욱",
+        "문현진",
+        "한학자"
+      ],
+      "author": "권지연, 강진구, 김은도"
+    },
     {
       "date": "2026-12-02",
       "title": "이재명 지지율 하락, 코어 아닌 조국혁신당 지지층서 컸다",
