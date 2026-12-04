@@ -1,9 +1,30 @@
 {
-  "updated_at": "2026-12-03T15:30:48+09:00",
+  "updated_at": "2026-12-04T16:35:22+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 606,
+  "count": 607,
   "articles": [
+    {
+      "date": "2026-12-04",
+      "title": "이재명 계엄 라이브, 선포 20분 뒤 밤 10시 47분 7초",
+      "url": "https://newtamsa.org/news/H3KN5C",
+      "category": "특별기획",
+      "tags": [
+        "비상계엄",
+        "내란",
+        "이재명",
+        "정청래",
+        "유시민",
+        "김어준",
+        "정천수",
+        "헬기",
+        "거짓말",
+        "양주",
+        "유튜브",
+        "메타데이터"
+      ],
+      "author": "박대용, 강진구, 배기성"
+    },
     {
       "date": "2026-12-03",
       "title": "자유총연맹 남산 부지, 최저가 통일교 연관 컨소시엄에 1순위",
