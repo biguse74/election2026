@@ -1,9 +1,27 @@
 {
-  "updated_at": "2026-12-06T04:59:59+09:00",
+  "updated_at": "2026-12-06T15:21:23+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 607,
+  "count": 608,
   "articles": [
+    {
+      "date": "2026-12-06",
+      "title": "박우량측 뉴탐사 고발 7건 모두 무혐의, 김태성 군수도 불기소",
+      "url": "https://newtamsa.org/news/b9uBhw",
+      "category": "호남뉴탐사",
+      "tags": [
+        "전남",
+        "신안군",
+        "박우량",
+        "장세일",
+        "김태성",
+        "선거법",
+        "보완수사",
+        "불송치",
+        "정원수조합"
+      ],
+      "author": "강진구, 박대용"
+    },
     {
       "date": "2026-12-04",
       "title": "이재명 계엄 라이브, 선포 20분 뒤 밤 10시 47분 7초",
