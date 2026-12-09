@@ -1,9 +1,29 @@
 {
-  "updated_at": "2026-12-09T02:49:21+09:00",
+  "updated_at": "2026-12-09T19:11:36+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 610,
+  "count": 611,
   "articles": [
+    {
+      "date": "2026-12-09",
+      "title": "조희대 탄핵소추안 6대 사유, 피의자 신분 한덕수 재판 포함",
+      "url": "https://newtamsa.org/news/cCMNu4",
+      "category": "특별기획",
+      "tags": [
+        "대법원",
+        "조희대",
+        "사법부",
+        "민주당",
+        "탄핵소추안",
+        "국회",
+        "선서거부",
+        "양부남",
+        "탄핵수추단장",
+        "한덕수",
+        "이재명"
+      ],
+      "author": "강진구, 박대용, 배기성"
+    },
     {
       "date": "2026-12-08",
       "title": "이광희, 정청래 '깃발'에 당원주권위 역제안",
