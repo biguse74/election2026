@@ -1,9 +1,43 @@
 {
-  "updated_at": "2026-12-10T11:34:21+09:00",
+  "updated_at": "2026-12-11T07:06:05+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 612,
+  "count": 614,
   "articles": [
+    {
+      "date": "2026-12-10",
+      "title": "조희대 대법원, 계엄 밤 \"사법권은 계엄사령관에게\" 소추안 적시",
+      "url": "https://newtamsa.org/news/5Dbzg6",
+      "category": "데이터",
+      "tags": [
+        "조희대",
+        "대법원장",
+        "대법원",
+        "탄핵소추안",
+        "헌법재판소",
+        "내란",
+        "계엄",
+        "비상계엄",
+        "사법권"
+      ],
+      "author": "박대용, 강진구"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "조희대 대법원, 계엄 밤 \"사법권은 계엄사령관에게\" 소추안 적시",
+      "url": "https://newtamsa.org/news/PnWiSJ",
+      "category": "데이터",
+      "tags": [
+        "조희대",
+        "대법원",
+        "사법권",
+        "계엄사령관",
+        "대법원장",
+        "탄핵소추안",
+        "헌법재판소"
+      ],
+      "author": "박대용, 강진구"
+    },
     {
       "date": "2026-12-10",
       "title": "정청래 전대 집회에 호남일보TV 국장, 청년 15명 대동",
