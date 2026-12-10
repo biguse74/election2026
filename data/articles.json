@@ -1,9 +1,24 @@
 {
-  "updated_at": "2026-12-09T19:11:36+09:00",
+  "updated_at": "2026-12-10T11:34:21+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 611,
+  "count": 612,
   "articles": [
+    {
+      "date": "2026-12-10",
+      "title": "정청래 전대 집회에 호남일보TV 국장, 청년 15명 대동",
+      "url": "https://newtamsa.org/news/Ly1yeQ",
+      "category": "단독보도",
+      "tags": [
+        "호남일보",
+        "조기철",
+        "정청래",
+        "청년",
+        "반분신",
+        "비밀연합"
+      ],
+      "author": "강진구, 박대용"
+    },
     {
       "date": "2026-12-09",
       "title": "조희대 탄핵소추안 6대 사유, 피의자 신분 한덕수 재판 포함",
