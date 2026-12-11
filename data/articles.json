@@ -1,9 +1,44 @@
 {
-  "updated_at": "2026-12-11T07:06:05+09:00",
+  "updated_at": "2026-12-11T23:02:01+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 614,
+  "count": 616,
   "articles": [
+    {
+      "date": "2026-12-11",
+      "title": "조희대 직무정지, 계엄 밤 행정처장 천대엽이 대법원 맡았다",
+      "url": "https://newtamsa.org/news/ZBLXGr",
+      "category": "특별기획",
+      "tags": [
+        "조희대",
+        "대법원장",
+        "대법원",
+        "비상계엄",
+        "내란",
+        "탄핵소추안",
+        "국회"
+      ],
+      "author": "김은도, 배기성, 강진구"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "한준호 청문회 질의 123건·쟁점 36개 전수 분석",
+      "url": "https://newtamsa.org/news/_7HJ5d",
+      "category": "데이터",
+      "tags": [
+        "한준호",
+        "행정안전부",
+        "장관",
+        "인사청문회",
+        "조국혁신당",
+        "정춘생",
+        "윤건영",
+        "골수기증",
+        "태권도",
+        "주진우"
+      ],
+      "author": "박대용"
+    },
     {
       "date": "2026-12-10",
       "title": "조희대 대법원, 계엄 밤 \"사법권은 계엄사령관에게\" 소추안 적시",
