@@ -1,9 +1,25 @@
 {
-  "updated_at": "2026-12-12T22:59:19+09:00",
+  "updated_at": "2026-12-13T21:09:19+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 616,
+  "count": 617,
   "articles": [
+    {
+      "date": "2026-12-13",
+      "title": "정청래 측근 4명 모두 호남일보TV 국장과 구면",
+      "url": "https://newtamsa.org/news/otAipI",
+      "category": "호남뉴탐사",
+      "tags": [
+        "정청래",
+        "호남일보",
+        "조기철",
+        "이상호",
+        "허신학",
+        "이진련",
+        "윤혜연"
+      ],
+      "author": "강진구, 박대용"
+    },
     {
       "date": "2026-12-11",
       "title": "조희대 직무정지, 계엄 밤 행정처장 천대엽이 대법원 맡았다",
