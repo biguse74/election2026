@@ -1,9 +1,36 @@
 {
-  "updated_at": "2026-12-13T21:09:19+09:00",
+  "updated_at": "2026-12-14T21:58:54+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 617,
+  "count": 619,
   "articles": [
+    {
+      "date": "2026-12-14",
+      "title": "조희대 시국선언 지도, 개인 글 한 건만 올라와도 '참여 대학'",
+      "url": "https://newtamsa.org/news/WGNMoO",
+      "category": "심층분석",
+      "tags": [
+        "조희대",
+        "탄핵",
+        "대학생",
+        "시국선언"
+      ],
+      "author": "박대용"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "무안 지렁이 업체, 허가 최대치보다 폐기물 23% 더 받아",
+      "url": "https://newtamsa.org/news/nSYuAt",
+      "category": "호남뉴탐사",
+      "tags": [
+        "무안군",
+        "지렁이",
+        "폐기물",
+        "군의회",
+        "김산"
+      ],
+      "author": "허경혜, 강진구"
+    },
     {
       "date": "2026-12-13",
       "title": "정청래 측근 4명 모두 호남일보TV 국장과 구면",
