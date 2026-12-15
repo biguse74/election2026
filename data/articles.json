@@ -1,9 +1,49 @@
 {
-  "updated_at": "2026-12-14T21:58:54+09:00",
+  "updated_at": "2026-12-16T03:48:14+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 619,
+  "count": 621,
   "articles": [
+    {
+      "date": "2026-12-15",
+      "title": "한동훈 서명에 가짜 이름 넣었더니 12만9211번째 '지킴이'",
+      "url": "https://newtamsa.org/news/qKlGj6",
+      "category": "긴급보도",
+      "tags": [
+        "조희대",
+        "한동훈",
+        "탄핵",
+        "한준호",
+        "가짜서명"
+      ],
+      "author": "박대용"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "조희대 대리인은 11년 전 서영교 청탁 의혹 메일 받은 판사",
+      "url": "https://newtamsa.org/news/c3NlbV",
+      "category": "심층분석",
+      "tags": [
+        "조희대",
+        "친윤로펌",
+        "율우",
+        "이종석",
+        "이은애",
+        "헌법재판소",
+        "재판관",
+        "안동완",
+        "서영교",
+        "임성근",
+        "각하",
+        "임종헌",
+        "사법농단",
+        "이정민",
+        "김상환",
+        "오영준",
+        "판사"
+      ],
+      "author": "박대용, 강진구"
+    },
     {
       "date": "2026-12-14",
       "title": "조희대 시국선언 지도, 개인 글 한 건만 올라와도 '참여 대학'",
