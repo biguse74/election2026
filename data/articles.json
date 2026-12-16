@@ -1,9 +1,43 @@
 {
-  "updated_at": "2026-12-16T03:48:14+09:00",
+  "updated_at": "2026-12-16T20:17:02+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 621,
+  "count": 623,
   "articles": [
+    {
+      "date": "2026-12-16",
+      "title": "대학가는 조희대 편 아니다, 탄핵 찬성 대학생들 들고일어났다",
+      "url": "https://newtamsa.org/news/GxD9w5",
+      "category": "심층분석",
+      "tags": [
+        "고려대",
+        "조희대",
+        "비상대책위원회",
+        "학생총회",
+        "탄핵",
+        "한동훈",
+        "김재규",
+        "한덕수"
+      ],
+      "author": "김은도, 배기성, 강진구"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "고려대 조희대 탄핵 찬반 학생, 둘 다 비대위 성명 부족 지적",
+      "url": "https://newtamsa.org/news/cqzDCf",
+      "category": "심층분석",
+      "tags": [
+        "고려대",
+        "조희대",
+        "비상대책위원회",
+        "학생총회",
+        "탄핵",
+        "한동훈",
+        "김재규",
+        "한덕수"
+      ],
+      "author": "배기성, 김은도, 강진구"
+    },
     {
       "date": "2026-12-15",
       "title": "한동훈 서명에 가짜 이름 넣었더니 12만9211번째 '지킴이'",
