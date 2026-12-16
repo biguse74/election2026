@@ -1,9 +1,29 @@
 {
-  "updated_at": "2026-12-16T20:17:02+09:00",
+  "updated_at": "2026-12-17T05:51:52+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 623,
+  "count": 624,
   "articles": [
+    {
+      "date": "2026-12-17",
+      "title": "조희대, 위헌인 줄 알고도 '영장 없는 체포' 포고령에 침묵했다",
+      "url": "https://newtamsa.org/news/7SQSNF",
+      "category": "심층분석",
+      "tags": [
+        "조희대",
+        "탄핵",
+        "천대엽",
+        "포고령",
+        "비상계엄",
+        "영장주의",
+        "대법원",
+        "탄핵소추안",
+        "영장",
+        "헌법재판소",
+        "윤석열"
+      ],
+      "author": "박대용, 강진구"
+    },
     {
       "date": "2026-12-16",
       "title": "대학가는 조희대 편 아니다, 탄핵 찬성 대학생들 들고일어났다",
