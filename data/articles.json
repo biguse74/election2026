@@ -1,9 +1,50 @@
 {
-  "updated_at": "2026-12-17T21:34:09+09:00",
+  "updated_at": "2026-12-18T13:24:27+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 624,
+  "count": 626,
   "articles": [
+    {
+      "date": "2026-12-18",
+      "title": "고려대 학생총회, 무엇을 규탄할지 '총회서 정하자'더니 표결 직행",
+      "url": "https://newtamsa.org/news/ctTNdQ",
+      "category": "심층분석",
+      "tags": [
+        "조희대",
+        "탄핵소추",
+        "대법원장",
+        "고려대",
+        "학생총회",
+        "결의"
+      ],
+      "author": "박대용"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "조희대 \"계엄사 파견 거부\", 국회가 계엄 해제 의결한 뒤였다",
+      "url": "https://newtamsa.org/news/RT1Y83",
+      "category": "단독보도",
+      "tags": [
+        "조희대",
+        "탄핵",
+        "천대엽",
+        "포고령",
+        "비상계엄",
+        "영장주의",
+        "대법원",
+        "탄핵소추안",
+        "영장",
+        "헌법재판소",
+        "윤석열",
+        "법원행정처",
+        "계엄사",
+        "국회",
+        "계엄 해제",
+        "연합뉴스",
+        "황윤기"
+      ],
+      "author": "강진구, 김은도, 배기성"
+    },
     {
       "date": "2026-12-17",
       "title": "조희대, 위헌인 줄 알고도 '영장 없는 체포' 포고령에 침묵했다",
