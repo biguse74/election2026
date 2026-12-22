@@ -1,9 +1,43 @@
 {
-  "updated_at": "2026-12-21T23:30:47+09:00",
+  "updated_at": "2026-12-22T14:53:09+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 628,
+  "count": 630,
   "articles": [
+    {
+      "date": "2026-12-22",
+      "title": "정천수 \"법인입니다\"라며 후원 요청, 실제 계좌는 본인 명의",
+      "url": "https://newtamsa.org/news/CWEfqa",
+      "category": "팩트체크",
+      "tags": [
+        "정천수",
+        "후원사기",
+        "예금주",
+        "법인계좌",
+        "개인계좌",
+        "후원의날",
+        "열린공감TV"
+      ],
+      "author": "뉴탐사"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "조희대 대법원, 계엄 당시 재판 관할 검토 인정해놓고 국회선 말 바꿨다",
+      "url": "https://newtamsa.org/news/SWBsTn",
+      "category": "단독보도",
+      "tags": [
+        "법원행정처",
+        "천대엽",
+        "비상계엄",
+        "내란",
+        "재판관할권",
+        "계엄사",
+        "조선일보",
+        "채널A",
+        "황인성"
+      ],
+      "author": "강진구, 박대용"
+    },
     {
       "date": "2026-12-21",
       "title": "무안 지렁이 업체가 탓한 매립지 땅주인, 업체 등기이사였다",
