@@ -1,9 +1,26 @@
 {
-  "updated_at": "2026-12-22T22:39:05+09:00",
+  "updated_at": "2026-12-23T14:10:22+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 630,
+  "count": 631,
   "articles": [
+    {
+      "date": "2026-12-23",
+      "title": "조희대 대법원, 계엄 밤 1시간 반 회의해 놓고 국회엔 20분도 안 했다고 답변",
+      "url": "https://newtamsa.org/news/Nwf7Lj",
+      "category": "뉴탐사 인사이트",
+      "tags": [
+        "조희대",
+        "노경필",
+        "천대엽",
+        "법원행정처",
+        "계엄사",
+        "비상계엄",
+        "탄핵심판",
+        "조계원"
+      ],
+      "author": "강진구, 김은도, 배기성"
+    },
     {
       "date": "2026-12-22",
       "title": "정천수 \"법인입니다\"라며 후원 요청, 실제 계좌는 본인 명의",
