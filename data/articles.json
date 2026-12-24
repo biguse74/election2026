@@ -1,9 +1,28 @@
 {
-  "updated_at": "2026-12-23T22:17:03+09:00",
+  "updated_at": "2026-12-24T14:16:19+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 631,
+  "count": 632,
   "articles": [
+    {
+      "date": "2026-12-24",
+      "title": "부정선거 외치던 올림픽공원 썰렁, 참가자들 신촌으로 흩어졌다",
+      "url": "https://newtamsa.org/news/ih6fJK",
+      "category": "탐사보도",
+      "tags": [
+        "신촌",
+        "올림픽공원",
+        "헌법재판소",
+        "녹십자",
+        "재판소원",
+        "조희대",
+        "이재명",
+        "김영수",
+        "대학생",
+        "헌재"
+      ],
+      "author": "강진구, 박대용"
+    },
     {
       "date": "2026-12-23",
       "title": "조희대 대법원, 계엄 밤 1시간 반 회의해 놓고 국회엔 20분도 안 했다고 답변",
