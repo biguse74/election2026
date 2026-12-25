@@ -1,9 +1,26 @@
 {
-  "updated_at": "2026-12-24T22:26:48+09:00",
+  "updated_at": "2026-12-25T13:59:31+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 632,
+  "count": 633,
   "articles": [
+    {
+      "date": "2026-12-25",
+      "title": "김명수 침묵은 탄핵 사유라던 국힘, 조희대 계엄 침묵은 감쌌다",
+      "url": "https://newtamsa.org/news/6kOeFT",
+      "category": "탐사보도",
+      "tags": [
+        "조희대",
+        "김명수",
+        "국민의힘",
+        "주호영",
+        "탄핵소추안",
+        "계엄",
+        "민주당",
+        "서울대"
+      ],
+      "author": "강진구, 배기성, 김은도"
+    },
     {
       "date": "2026-12-24",
       "title": "부정선거 외치던 올림픽공원 썰렁, 참가자들 신촌으로 흩어졌다",
