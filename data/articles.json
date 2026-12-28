@@ -1,9 +1,17 @@
 {
-  "updated_at": "2026-12-28T14:13:26+09:00",
+  "updated_at": "2026-12-29T00:48:33+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 635,
+  "count": 636,
   "articles": [
+    {
+      "date": "2026-12-01",
+      "title": "서왕진 의원 “무분별한 디지털기술 ‧ 인공지능 활용 노동 감시 ‧ 통제 규제해야”",
+      "url": "https://newtamsa.org/news/ABVwxU",
+      "category": "국회",
+      "tags": [],
+      "author": "김은도"
+    },
     {
       "date": "2026-12-28",
       "title": "노관규가 사건 청탁했다는 지청장, 조은석 특검이었다",
