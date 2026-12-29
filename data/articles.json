@@ -1,9 +1,27 @@
 {
-  "updated_at": "2026-12-29T15:19:33+09:00",
+  "updated_at": "2026-12-30T04:42:24+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 637,
+  "count": 638,
   "articles": [
+    {
+      "date": "2026-12-30",
+      "title": "조희대, 계엄 밤 회의 소집 지시 드러나면 파면 위기",
+      "url": "https://newtamsa.org/news/0DU95Z",
+      "category": "탐사보도",
+      "tags": [
+        "조희대",
+        "대법원장",
+        "헌법재판소",
+        "탄핵심판",
+        "비상계엄",
+        "천대엽",
+        "노경필",
+        "법원행정처",
+        "내란"
+      ],
+      "author": "강진구, 김은도, 배기성"
+    },
     {
       "date": "2026-12-29",
       "title": "트럼프 SNS 받아쓴 국내 언론, 쿠바 폭격 '성공'으로 전했다",
