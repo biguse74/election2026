@@ -1,9 +1,31 @@
 {
-  "updated_at": "2026-12-29T00:48:33+09:00",
+  "updated_at": "2026-12-29T15:19:33+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 636,
+  "count": 637,
   "articles": [
+    {
+      "date": "2026-12-29",
+      "title": "트럼프 SNS 받아쓴 국내 언론, 쿠바 폭격 '성공'으로 전했다",
+      "url": "https://newtamsa.org/news/Ku5FeS",
+      "category": "심층분석",
+      "tags": [
+        "트럼프",
+        "쿠바",
+        "쿠바 폭격",
+        "드론",
+        "문화일보",
+        "서울신문",
+        "서울경제",
+        "악시오스",
+        "미디어비평",
+        "SBS",
+        "미국",
+        "전쟁",
+        "침공"
+      ],
+      "author": "박대용, 강진구"
+    },
     {
       "date": "2026-12-01",
       "title": "서왕진 의원 “무분별한 디지털기술 ‧ 인공지능 활용 노동 감시 ‧ 통제 규제해야”",
