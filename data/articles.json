@@ -1,9 +1,27 @@
 {
-  "updated_at": "2026-12-30T22:48:43+09:00",
+  "updated_at": "2026-12-31T14:27:30+09:00",
   "source_url": "https://newtamsa.org/p/gongcheon",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1r1ph786QUFGC_rHIOEUdOeQ6L-MvRtcHJvbW6yDJOVA/gviz/tq?tqx=out:csv&gid=0",
-  "count": 638,
+  "count": 639,
   "articles": [
+    {
+      "date": "2026-12-31",
+      "title": "조희대 측, 이재명 기록 미리 보게 한 사람 안 밝혔다",
+      "url": "https://newtamsa.org/news/BDqXS5",
+      "category": "탐사보도",
+      "tags": [
+        "조희대",
+        "헌법재판소",
+        "탄핵심판",
+        "정계선",
+        "재판연구관",
+        "이재명",
+        "선거법",
+        "이정민",
+        "노경필"
+      ],
+      "author": "강진구, 박대용"
+    },
     {
       "date": "2026-12-30",
       "title": "조희대, 계엄 밤 회의 소집 지시 드러나면 파면 위기",
